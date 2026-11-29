@@ -1,4 +1,6 @@
-### LuHui
+# LuHui
+
+**Local-first Windows tools and offline executable-evidence checkers — reproducible, inspectable, and built to run on your own machine.**
 
 两类东西，都是**离线、可复核、能自己改**的：
 
@@ -16,11 +18,11 @@
 | [番茄闹钟](https://github.com/gedouluhui/fanqie-alarm) | 整个应用就是一个 HTML 的番茄钟；零依赖、零网络请求 | HTML · C# · WebView2 |
 | [pc-phone-proxy](https://github.com/gedouluhui/pc-phone-proxy) | 电脑 + 安卓双端自动选线，自建节点池、敏感域直连 | Python · Java · sing-box / Xray |
 
-#### 可执行证据
+#### 可执行证据（18）
 
 | 方向 | 项目 |
 |---|---|
-| 训练与推理 | [resumetrace](https://github.com/gedouluhui/resumetrace)（跨真实进程退出的断点恢复）· [stepcontract](https://github.com/gedouluhui/stepcontract)（训练步契约）· [mergeproof](https://github.com/gedouluhui/mergeproof)（LoRA 合并核验）· [weight-witness](https://github.com/gedouluhui/weight-witness)（safetensors 分片归属）· [attnwitness](https://github.com/gedouluhui/attnwitness)（注意力掩码见证）· [roundoff-lab](https://github.com/gedouluhui/roundoff-lab)（量化误差诊断）· [stride-lens](https://github.com/gedouluhui/stride-lens)（张量布局与别名） |
+| 训练与推理 | [llm-systems-lab](https://github.com/gedouluhui/llm-systems-lab)（小型 decoder 的数值与 KV-cache 验收）· [resumetrace](https://github.com/gedouluhui/resumetrace)（跨真实进程退出的断点恢复）· [stepcontract](https://github.com/gedouluhui/stepcontract)（训练步契约）· [mergeproof](https://github.com/gedouluhui/mergeproof)（LoRA 合并核验）· [weight-witness](https://github.com/gedouluhui/weight-witness)（safetensors 分片归属）· [attnwitness](https://github.com/gedouluhui/attnwitness)（注意力掩码见证）· [roundoff-lab](https://github.com/gedouluhui/roundoff-lab)（量化误差诊断）· [stride-lens](https://github.com/gedouluhui/stride-lens)（张量布局与别名） |
 | 数据与检索 | [vector-result-audit](https://github.com/gedouluhui/vector-result-audit)（并列感知的召回与过滤泄漏）· [maskledger](https://github.com/gedouluhui/maskledger)（COCO 分割转换损失）· [installscope](https://github.com/gedouluhui/installscope)（wheel 安装目标冲突） |
 | 文本与接口 | [chat-input-contract](https://github.com/gedouluhui/chat-input-contract)（分词与模板漂移）· [schema-boundary](https://github.com/gedouluhui/schema-boundary)（JSON Schema 语义兼容反例）· [stream-contract](https://github.com/gedouluhui/stream-contract)（SSE / 流式客户端边界）· [bitequiv](https://github.com/gedouluhui/bitequiv)（定宽整数改写等价性） |
 | 文档与数据 | [plotproof](https://github.com/gedouluhui/plotproof)（Matplotlib 导出 PDF 的文字证据）· [frameledger](https://github.com/gedouluhui/frameledger)（抽帧时间戳契约）· [planbench-sqlite](https://github.com/gedouluhui/planbench-sqlite)（同一快照上比 SQL 与索引） |
